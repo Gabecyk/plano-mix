@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gabriel\\Documents\\GitHub\\pbr-ads-2024-2-p4-tiam-t1-208311-plano-de-mix-react\\src\\backend-plano-de-mix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{998EEE2B-B222-4406-914E-F8B881557C2B}|backend-plano-de-mix\\backend-plano-de-mix.csproj|c:\\users\\gabriel\\documents\\github\\pbr-ads-2024-2-p4-tiam-t1-208311-plano-de-mix-react\\src\\backend-plano-de-mix\\backend-plano-de-mix\\controllers\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{998EEE2B-B222-4406-914E-F8B881557C2B}|backend-plano-de-mix\\backend-plano-de-mix.csproj|solutionrelative:backend-plano-de-mix\\controllers\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\Documents\\GitHub\\pbr-ads-2024-2-p4-tiam-t1-208311-plano-de-mix-react\\src\\backend-plano-de-mix\\backend-plano-de-mix\\Controllers\\Login.cs",
+              "RelativeDocumentMoniker": "backend-plano-de-mix\\Controllers\\Login.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\Documents\\GitHub\\pbr-ads-2024-2-p4-tiam-t1-208311-plano-de-mix-react\\src\\backend-plano-de-mix\\backend-plano-de-mix\\Controllers\\Login.cs",
+              "RelativeToolTip": "backend-plano-de-mix\\Controllers\\Login.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T13:31:50.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
